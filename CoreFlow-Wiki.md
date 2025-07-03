@@ -1,5 +1,3 @@
-# CoreFlow Wiki
-
 ## 프로젝트 산출물
 
 - 📄 [WBS](#wbs)
