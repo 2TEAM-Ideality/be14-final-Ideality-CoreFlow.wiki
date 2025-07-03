@@ -9,6 +9,8 @@
   EC2에 jar을 배포합니다. 이 후 프로그램이 잘 돌아가는지에 대한 확인은 Elastic beanstalk의
   로그 시스템으로 확인합니다.
 
+<br> 
+
 ### 📁 전체 아키텍처 개요
 ```
 GitHub (main push)
@@ -16,7 +18,7 @@ GitHub (main push)
           ├── [Frontend] → S3 정적 웹 호스팅 업로드
           └── [Backend] → Elastic Beanstalk Blue/Green 배포
 ```
-
+<br>
 
 ### 🛠 기술 스택
 | 항목            | 도구/서비스                                      |
