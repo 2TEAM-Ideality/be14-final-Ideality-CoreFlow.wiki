@@ -1,1 +1,5 @@
-Welcome to the be14-final-Ideality-CoreFlow wiki!
+## 프로젝트 산출물
+
+- 📄 [프로젝트 기획](#프로젝트-기획)
+- 📂 [프로젝트 설계](#프로젝트-설계)
+
